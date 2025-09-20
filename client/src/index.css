@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(48, 100%, 98%);
+  --foreground: hsl(20, 14.3%, 20%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 20%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 20%);
+  --primary: hsl(25, 75%, 47%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(120, 61%, 34%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --muted: hsl(48, 20%, 95%);
+  --muted-foreground: hsl(20, 14.3%, 40%);
+  --accent: hsl(51, 100%, 50%);
+  --accent-foreground: hsl(20, 14.3%, 20%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(48, 20%, 90%);
+  --input: hsl(48, 20%, 90%);
+  --ring: hsl(25, 75%, 47%);
+  --radius: 0.75rem;
+  
+  --terracotta-50: hsl(25, 85%, 95%);
+  --terracotta-100: hsl(25, 75%, 85%);
+  --terracotta-500: hsl(25, 75%, 47%);
+  --terracotta-600: hsl(25, 75%, 40%);
+  --terracotta-700: hsl(25, 75%, 35%);
+  
+  --forest-500: hsl(120, 61%, 34%);
+  --forest-600: hsl(120, 61%, 28%);
+  --forest-700: hsl(120, 61%, 24%);
+  
+  --gold-400: hsl(51, 100%, 60%);
+  --gold-500: hsl(51, 100%, 50%);
+  --gold-600: hsl(51, 100%, 45%);
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+.dark {
+  --background: hsl(20, 20%, 6%);
+  --foreground: hsl(48, 100%, 95%);
+  --card: hsl(20, 20%, 8%);
+  --card-foreground: hsl(48, 100%, 95%);
+  --popover: hsl(20, 20%, 8%);
+  --popover-foreground: hsl(48, 100%, 95%);
+  --primary: hsl(25, 75%, 55%);
+  --primary-foreground: hsl(20, 20%, 8%);
+  --secondary: hsl(120, 40%, 40%);
+  --secondary-foreground: hsl(48, 100%, 95%);
+  --muted: hsl(20, 20%, 12%);
+  --muted-foreground: hsl(48, 20%, 60%);
+  --accent: hsl(51, 80%, 45%);
+  --accent-foreground: hsl(20, 20%, 8%);
+  --border: hsl(20, 20%, 15%);
+  --input: hsl(20, 20%, 15%);
+  --ring: hsl(25, 75%, 55%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer components {
+  .hero-pattern {
+    background-image: 
+      radial-gradient(circle at 25% 25%, hsl(51 100% 50% / 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 75% 75%, hsl(25 75% 47% / 0.1) 0%, transparent 50%);
+  }
+  
+  .craft-shadow {
+    box-shadow: 0 10px 25px -5px rgba(210, 105, 30, 0.1), 0 10px 10px -5px rgba(210, 105, 30, 0.04);
+  }
+  
+  .craft-card {
+    transition: all 0.3s ease;
+  }
+  
+  .craft-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}
