@@ -38,8 +38,8 @@ export default function Marketplace() {
   // Build filters object for API call
   const filters = {
     ...(searchQuery && { search: searchQuery }),
-    ...(selectedCategory && { category: selectedCategory }),
-    ...(priceRange && (() => {
+    ...(selectedCategory && selectedCategory !== 'all' && { category: selectedCategory }),
+    ...(priceRange && priceRange !== 'all' && (() => {
       switch (priceRange) {
         case 'under-1000': return { maxPrice: 1000 };
         case '1000-5000': return { minPrice: 1000, maxPrice: 5000 };
@@ -131,7 +131,7 @@ export default function Marketplace() {
                     <SelectValue placeholder="All Categories" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All Categories</SelectItem>
+                    <SelectItem value="all">All Categories</SelectItem>
                     {categories.map((category) => (
                       <SelectItem key={category.id} value={category.id}>
                         {category.name}
@@ -148,7 +148,7 @@ export default function Marketplace() {
                     <SelectValue placeholder="All Prices" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">All Prices</SelectItem>
+                    <SelectItem value="all">All Prices</SelectItem>
                     <SelectItem value="under-1000">Under ₹1,000</SelectItem>
                     <SelectItem value="1000-5000">₹1,000 - ₹5,000</SelectItem>
                     <SelectItem value="5000-15000">₹5,000 - ₹15,000</SelectItem>
@@ -164,7 +164,7 @@ export default function Marketplace() {
                     <SelectValue placeholder="Featured" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="">Featured</SelectItem>
+                    <SelectItem value="featured">Featured</SelectItem>
                     <SelectItem value="price-low">Price: Low to High</SelectItem>
                     <SelectItem value="price-high">Price: High to Low</SelectItem>
                     <SelectItem value="newest">Newest</SelectItem>
