@@ -1,0 +1,202 @@
+Product Requirement Document (PRD)
+
+Project Title: CraftConnect AI – AI-Powered Marketplace Assistant for Local Artisans
+Prepared For: Hackathon / Development Team / Stakeholders
+Version: 1.0
+
+1. Problem Statement
+
+Indian artisans and craftsmen, though rich in cultural heritage, face challenges in reaching digital audiences due to:
+
+Lack of digital marketing knowledge.
+
+Language barriers (local dialects vs pan-India/global buyers).
+
+Limited ability to showcase craft stories effectively.
+
+Difficulty in pricing, understanding demand trends, and logistics.
+This results in low visibility, limited sales, and sustainability threats for traditional crafts.
+
+2. Objective
+
+To create an AI-powered digital marketplace assistant that empowers artisans by:
+
+Helping them digitally showcase and narrate their craft stories.
+
+Providing AI-driven market insights and personalized recommendations.
+
+Bridging the gap between traditional heritage crafts and modern digital buyers.
+
+Expanding reach across regional, national, and global markets.
+
+3. Target Users
+🎨 Primary Users
+
+Local artisans (e.g., Kanchipuram saree weavers, Madhubani painters, terracotta makers).
+
+🛍 Secondary Users
+
+Buyers (urban Indian customers, NRIs, global craft lovers).
+
+NGOs & govt. organizations supporting artisans.
+
+4. Key Features & Requirements
+4.1 Artisan Onboarding
+
+Voice/Video Guided Onboarding in local languages.
+
+Auto-translation of artisan inputs into English/Hindi.
+
+Easy sign-up with phone OTP/social login.
+
+4.2 Product Upload & Storytelling
+
+Upload via photo → AI auto-enhances images.
+
+AI generates multilingual product descriptions + cultural storytelling.
+
+Auto-tagging of craft type, region, and festival relevance.
+
+4.3 Market Intelligence for Artisans
+
+Dashboard with:
+
+Price suggestions based on trends.
+
+Buyer interest insights (e.g., “Sarees popular in North India weddings”).
+
+Seasonal demand predictions (Diwali, Karva Chauth, Pongal).
+
+4.4 Buyer-Side Features
+
+AI-powered product recommendations.
+
+Personalized storytelling (heritage, luxury, eco-friendly focus).
+
+Search & discovery by craft, region, festival.
+
+4.5 AI Assistant (Core USP)
+
+Chatbot (Dialogflow + PaLM API) to guide artisans:
+
+“How do I price my saree?”
+
+“Which color/design is trending in Delhi weddings?”
+
+Buyer chatbot for discovery:
+
+“Show me traditional Tamil sarees for weddings.”
+
+4.6 Logistics & Payments
+
+Payment gateways: Razorpay / Google Pay.
+
+Integration with courier APIs (Shiprocket, Delhivery).
+
+Real-time order tracking.
+
+4.7 Analytics & Growth
+
+Artisan dashboard: Sales trends, customer feedback, inventory alerts.
+
+AI suggestions: “Try pastel shades for summer weddings in North India.”
+
+Auto-generated social media marketing posts.
+
+5. Non-Functional Requirements (NFRs)
+
+Scalability: Cloud Run / Kubernetes for growth.
+
+Accessibility: Voice input & regional languages support.
+
+Security: End-to-end encryption, secure payments.
+
+Performance: Fast product uploads (<3s image processing).
+
+Reliability: 99.9% uptime (Google Cloud SLA).
+
+6. Tech Stack
+
+Frontend: React.js (Web), Flutter (Mobile).
+
+Backend: Node.js + Express OR Django.
+
+Database: PostgreSQL (Cloud SQL), Firestore for real-time.
+
+Storage: Google Cloud Storage.
+
+AI/ML: Vertex AI (PaLM API), Vision AI, Recommendations AI, Translation AI, Dialogflow CX.
+
+Analytics: BigQuery + Looker Studio.
+
+Payments/Logistics: Razorpay + Shiprocket.
+
+7. User Journeys
+7.1 Artisan Journey
+
+Artisan downloads app → Onboards in Tamil voice UI.
+
+Uploads saree photo → AI enhances + auto-tags craft.
+
+AI generates multilingual storytelling description.
+
+Price recommendation displayed (₹15,000–₹20,000).
+
+Product goes live in marketplace.
+
+Orders come in → AI provides delivery pickup instructions.
+
+Artisan sees dashboard with sales insights + suggestions.
+
+7.2 Buyer Journey
+
+Buyer searches “South Indian wedding saree.”
+
+AI recommends Kanchipuram sarees with curated stories.
+
+Buyer reads artisan background (emotional connect).
+
+Buyer places order + pays online.
+
+Buyer can track delivery and rate product.
+
+8. Success Metrics
+
+📈 Adoption: # of artisans onboarded per month.
+
+🌍 Reach: Increase in sales across regions (e.g., TN → Delhi).
+
+💰 Profitability: Avg. revenue per artisan/month.
+
+🛒 Buyer Engagement: Avg. time on product pages, repeat purchase rate.
+
+❤️ Sustainability Impact: % artisans reporting higher income.
+
+9. Risks & Mitigations
+
+Low digital literacy: → Voice-based onboarding, video tutorials.
+
+Trust issues with payments/logistics: → Use verified partners + escrow model.
+
+AI bias in recommendations: → Regular model audits + human feedback loop.
+
+Scalability challenges: → Cloud-native architecture (Cloud Run, GKE).
+
+10. Roadmap
+Phase 1 (0–3 months)
+
+MVP: Artisan onboarding, product upload, AI storytelling, basic marketplace.
+
+Phase 2 (3–6 months)
+
+Market insights dashboard, trend analysis, multi-lingual UI.
+
+Logistics + payments integration.
+
+Phase 3 (6–12 months)
+
+AI marketing assistant (auto social posts).
+
+Buyer personalization, global launch (NRI focus).
+
+Blockchain certificate for premium crafts.
